@@ -7,14 +7,16 @@ int main()
     float height, weight, bmi;
 
     printf("Enter weight in kg: ");
-    if (scanf("%f", &weight) != 1 || weight <= 0)
+    scanf("%f", &weight);
+    if (weight <= 0)
     {
         printf("Invalid weight");
         return 0;
     }
 
     printf("Enter height in m: ");
-    if (scanf("%f", &height) != 1 || height <= 0)
+    scanf("%f", &height);
+    if ( height <= 0)
     {
         printf("Invalid height");
         return 0;
