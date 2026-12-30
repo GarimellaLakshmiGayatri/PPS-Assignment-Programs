@@ -7,7 +7,9 @@ int main()
     int amount, premium, discount, deliverycost;
 
     printf("Enter order amount: ");
-    if (scanf("%d", &amount) != 1 || amount < 0)
+    scanf("%d", &amount);
+
+    if (amount < 0)
     {
         printf("Invalid order amount");
         return 0;
@@ -18,8 +20,9 @@ int main()
         deliverycost = 0;
 
         printf("Enter premium (1 for Yes, 0 for No): ");
-        if (scanf("%d", &premium) != 1 ||
-            (premium != 0 && premium != 1))
+        scanf("%d", &premium);
+
+        if (premium != 0 && premium != 1)
         {
             printf("Invalid premium option");
             return 0;
