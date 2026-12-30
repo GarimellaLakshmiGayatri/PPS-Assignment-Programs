@@ -1,4 +1,3 @@
-
 /* Student Grade */
 #include <stdio.h>
 
@@ -7,12 +6,7 @@ int main()
     int m;
 
     printf("Enter Student marks: ");
-
-    if (scanf("%d", &m) != 1)
-    {
-        printf("Invalid input");
-        return 0;
-    }
+    scanf("%d", &m);
 
     if (m < 0 || m > 100)
         printf("Invalid mark");
